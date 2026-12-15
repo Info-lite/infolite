@@ -226,7 +226,7 @@ Normally, if the data format is “standard,” it will be automatically recogni
 
 #### Entering numerical values
 
--   The numerical input for **the source data of the calculation function** must be in **half-width characters** separated by three digits using a comma.
+-   The numerical input for **the source data of the calculation function** must be in **half-width characters**.
 -   Separate the three digits with a comma to automatically recognize the currency style without symbols `12,345`.
 -   Entering `\12345` is the currency style with symbols.
 -   Enter `%12.345` for a percentage format.
@@ -250,8 +250,8 @@ Normally, if the data format is “standard,” it will be automatically recogni
 Excel automatically determines whether the entry of a cell is a **number** or **string**. 
 For the actual display, refer to the image used in the previous section.
 
--   For numbers： right-aligned
--   For strings： left-aligned
+-   For numbers：right-aligned
+-   For strings：left-aligned
 
 #### Data cursor
 
@@ -320,7 +320,7 @@ First, adjust the cell width (height).
 
 {% screenshot en/width1.png "Adjusting cell width" %}
 
-&#9314; Multiple rows can be adjusted simultaneously. Press the Shift key, click on multiple rows, and drag any row to adjust the width.
+&#9314; Multiple columns can be adjusted simultaneously. Press the Shift key, click on multiple columns, and drag any colum to adjust the width.
 
 {% screenshot en/width2.png "Adjusting the width of multiple cells" %}
 
@@ -347,7 +347,7 @@ Subsequently , the cells are merged, and the text alignment is changed. Merge ce
 
 {% screenshot en/cellalloc3.png "Adjusting text alignment" %}
 
-Merge cells "B2" to "D2" in the same manner. Similarly, the cells can be merged vertically." Let us join "A2" to "A3".
+Merge cells "B2" to "D2" in the same manner. Similarly, the cells can be merged vertically. Let us join "A2" to "A3".
 
 
 You should now have the following.
@@ -431,7 +431,7 @@ Before entering the data, let us set the format of cells “B3” to “E12” a
 1.  Drag and select cells “B3” to “E12.”
 2.  In the [Home] ribbon and [Number] group, change the `Standard` to `Currency`.
 
-After setting this format, enter the data into the image above. However, they did not enter `1,000`, but simply `1000`. As a result of the previous setting, the [display format] is set to `Currency`; therefore. Excel automatically fills in the currency symbols and commas.
+After setting this format, enter the data into the image above. However, they did not enter `1,000`, but simply `1000`. As a result of the previous setting, the [display format] is set to `Currency`; therefore, Excel automatically fills in the currency symbols and commas.
 
 When you have finished entering the data, perform a tally calculation. Complete the table with a simple tidy-up.
 
