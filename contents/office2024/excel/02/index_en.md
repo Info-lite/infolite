@@ -194,7 +194,7 @@ Use auto-fill to rank each person.
 
 {% screenshot rank9_en.png "Fixing reference cells" %}
 
-&#9316; “F3" changes to "$\$$F$\$$3." The columns and rows marked with an asterisk `$` are fixed. This is the absolute reference state. In a similar manner, press the [F4] key to make "F12" an absolute reference.
+&#9316; “F3" changes to "$\$$F$\$$3." The columns and rows marked with an dollar sign `$` are fixed. This is the absolute reference state. In a similar manner, press the [F4] key to make "F12" an absolute reference.
 
 &#9317; Similar to that done earlier, use AutoFill to extend from "A3" to "A12."
 
@@ -243,7 +243,7 @@ Now, the price for Uesugi's Amaou has been calculated. Consequently, functions c
 
 &#9319; Thus far, only the price of Amaou has been calculated. In case of more available time, attempt to calculate the prices for the other varieties as well.
 
-In addition to rounding up, there exists a function for rounding down, referred to as `=ROUNDDOWN(number,digits)`, and a function for rounding up, referred to as `=ROUND(number,digits)`.
+In addition to rounding up, there exists a function for rounding down, referred to as `=ROUNDDOWN(number,digits)`, and a function for rounding off, referred to as `=ROUND(number,digits)`.
 
 
 Creating Basic Graphs
@@ -446,7 +446,7 @@ These charts are useful for viewing the bias of components, etc.
 Creating a composite graph with a second axis
 ---------------------------------
 
-The graphs we have created until now had one x-axis and one y-axis scale; however, it is possible to create a graph with two different y-axis.
+The graphs we have created until now had one x-axis and one y-axis scale; however, it is possible to create a graph with two different y-axes.
 
 In this example, we will create a graph of precipitation and temperature (rainfall–temperature diagram).
 
