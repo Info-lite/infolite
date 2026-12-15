@@ -130,8 +130,8 @@ Specify the table you just created for the [Search Criteria Range].
 {% screenshot textfilter6_en.png "Specifying Conditional Expressions" %}
 
 If you leave the [Selected by] field set to [Within Selection], the table will be the same as before, with the parts of the table that do not fit the criteria hidden. 
-If you select [Copy to another location], the "Criteria range" below will become active. 
-This creates a new table with only the records that match the criteria. In the "Criteria range" field, specify the range for which you want to create a new table.
+If you select [Copy to another location], the "Copy to" below will become active. 
+This creates a new table with only the records that match the criteria. In the "Copy to" field, specify the range for which you want to create a new table.
 
 In this case, we will create a table at `A60:I60`.
 
